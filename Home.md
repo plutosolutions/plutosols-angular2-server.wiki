@@ -1,0 +1,1 @@
+Angular2 Development Server is a readiness server for upcoming projects of Angular2 development. We develop Angular 2 with TypeScript and this setup will help us to save time of start development and less configuration for upcomming Angular2 projects.
